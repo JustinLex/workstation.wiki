@@ -4,12 +4,45 @@
     * https://pykickstart.readthedocs.io/en/latest/
     * Should make a straightforward install, then configure packages with Ansible
     * Might be able to do a straight OSTree install?
+    * EN_US locale
+    * intl keyboard layout
+    * network config?
+        * date/time should auto set after network is configured
+    * disks
+        * encrypted home partition using TPM key + passphrase
+        * no swap partition, unless hybrid-sleep works well (fix this up later)
+    *admin user (jlh)
 
 ## Ansible Configuration
 
+Prior Art:
+https://discussion.fedoraproject.org/t/how-i-automated-my-fedora-workstation-with-modular-ansible-roles/579
+https://github.com/egegunes/gimme-fedora
+https://github.com/jwflory/swiss-army
+
 * https://docs.ansible.com/ansible/latest/index.html
+* gnome
+    * keyboard layout
+    * location services
+    * Nextcloud integration
+    * Favorite apps
+
 * Packages
     * RPM-OSTree
+        * htop
+        * howdy
+        * Enpass
+            * https://www.enpass.io/support/how-to-install-enpass-on-linux/
+        * NVIDIA if on desktop
     * Flatpaks
+        * Enable Flathub
+        * email
+        * Steam
+        * Spotify
 * nmcli
-* secure setup through Nextcloud
+    * retrieve passwords and keys from nextcloud
+    * wifi-networks
+    * VPNs
+    * configure 10G card on desktop
+* Firefox Sync enable
+* Enpass Sync
