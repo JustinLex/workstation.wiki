@@ -39,6 +39,11 @@ Things to configure:
         * NVIDIA if on desktop
     * Flatpaks
         * Enable Flathub
+        * gnome apps
+            * calendar
+            * calculator
+            * Simple Scan
+            * Gnome Tweak Tool
         * email
         * Steam
         * Spotify
@@ -47,5 +52,5 @@ Things to configure:
     * wifi-networks
     * VPNs
     * configure 10G card on desktop
-* Firefox Sync enable
+* Firefox Sync enable + settings
 * Enpass Sync
