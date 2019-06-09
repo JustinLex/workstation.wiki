@@ -44,6 +44,9 @@ Things to configure:
             * calculator
             * Simple Scan
             * Gnome Tweak Tool
+            * evince
+            * gedit
+            * Shotwell
         * email
         * Steam
         * Spotify
