@@ -1,26 +1,29 @@
 ## Fedora Silverblue Installer
 
-* Kickstart
-    * https://pykickstart.readthedocs.io/en/latest/
-    * Should make a straightforward install, then configure packages with Ansible
-    * Might be able to do a straight OSTree install?
-    * EN_US locale
-    * intl keyboard layout
-    * network config?
-        * date/time should auto set after network is configured
-    * disks
-        * encrypted home partition using TPM key + passphrase
-        * no swap partition, unless hybrid-sleep works well (fix this up later)
-    *admin user (jlh)
+Kickstart:
+* https://pykickstart.readthedocs.io/en/latest/
+* Should make a straightforward install, then configure packages with Ansible
+* Might be able to do a straight OSTree install?
+* EN_US locale
+* intl keyboard layout
+* network config?
+    * date/time should auto set after network is configured
+* disks
+    * encrypted home partition using TPM key + passphrase
+    * no swap partition, unless hybrid-sleep works well (fix this up later)
+* admin user (jlh)
 
 ## Ansible Configuration
+
+https://docs.ansible.com/ansible/latest/index.html
 
 Prior Art:
 * https://discussion.fedoraproject.org/t/how-i-automated-my-fedora-workstation-with-modular-ansible-roles/579
 * https://github.com/egegunes/gimme-fedora
 * https://github.com/jwflory/swiss-army
 
-* https://docs.ansible.com/ansible/latest/index.html
+Things to configure:
+
 * gnome
     * keyboard layout
     * location services
