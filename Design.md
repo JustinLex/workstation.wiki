@@ -16,9 +16,9 @@
 ## Ansible Configuration
 
 Prior Art:
-https://discussion.fedoraproject.org/t/how-i-automated-my-fedora-workstation-with-modular-ansible-roles/579
-https://github.com/egegunes/gimme-fedora
-https://github.com/jwflory/swiss-army
+* https://discussion.fedoraproject.org/t/how-i-automated-my-fedora-workstation-with-modular-ansible-roles/579
+* https://github.com/egegunes/gimme-fedora
+* https://github.com/jwflory/swiss-army
 
 * https://docs.ansible.com/ansible/latest/index.html
 * gnome
