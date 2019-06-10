@@ -37,8 +37,12 @@ Things to configure:
         * Enpass
             * https://www.enpass.io/support/how-to-install-enpass-on-linux/
         * NVIDIA if on desktop
+            * akmod-nvidia
+            * xorg-x11-drv-nvidia
+            * xorg-x11-drv-nvidia-libs
+            * kernel command-line blacklist
     * Flatpaks
-        * Enable Flathub
+        * Enable Flathub & Flathub-beta
         * gnome apps
             * calendar
             * calculator
@@ -50,6 +54,7 @@ Things to configure:
         * email
         * Steam
         * Spotify
+        * Lutris
 * nmcli
     * retrieve passwords and keys from nextcloud
     * wifi-networks
