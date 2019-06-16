@@ -13,6 +13,10 @@ Kickstart:
     * no swap partition, unless hybrid-sleep works well (fix this up later)
 * admin user (jlh)
 
+Kickstart should run everything in ansible that doesnt require secrets, including setting up Gnome.
+
+On first boot user should run a different playbook that logs into Nextcloud and performs secret tasks.
+
 ## Ansible Configuration
 
 https://docs.ansible.com/ansible/latest/index.html
