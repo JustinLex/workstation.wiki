@@ -28,11 +28,13 @@ Prior Art:
 
 Things to configure:
 
-* gnome
-    * keyboard layout
-    * location services
-    * Nextcloud integration
-    * Favorite apps
+~~* gnome~~
+    ~~* keyboard layout~~
+    ~~* location services~~
+    ~~* Nextcloud integration~~
+    ~~* Favorite apps~~
+
+Gnome settings will be saved in the home directory
 
 * Packages
     * RPM-OSTree
@@ -40,12 +42,9 @@ Things to configure:
         * howdy
         * Enpass
             * https://www.enpass.io/support/how-to-install-enpass-on-linux/
-        * NVIDIA if on desktop
-            * akmod-nvidia
-            * xorg-x11-drv-nvidia
-            * xorg-x11-drv-nvidia-libs
-            * kernel command-line blacklist
+
     * Flatpaks
+Can be installed in parallel!
         * Enable Flathub & Flathub-beta
         * gnome apps
             * calendar
@@ -63,6 +62,11 @@ Things to configure:
     * retrieve passwords and keys from nextcloud
     * wifi-networks
     * VPNs
-    * configure 10G card on desktop
-* Firefox Sync enable + settings
-* Enpass Sync
+
+Hybrid sleep setup
+
+~~* Firefox Sync enable + settings~~
+
+~~* Enpass Sync~~
+
+Sync settings will be saved in home directory
